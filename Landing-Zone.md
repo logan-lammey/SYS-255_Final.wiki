@@ -1,6 +1,4 @@
-## SYS-255 Cloud Hosting Final Project
-
-**Logan Lammey & Colin Yeager**
+# SYS-255 Cloud Hosting Final Project
 
 ## Table of Contents
 
