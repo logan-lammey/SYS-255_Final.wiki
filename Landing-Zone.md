@@ -2,5 +2,7 @@
 
 **Logan Lammey & Colin Yeager**
 
-- [[Initial Research]]
-- [[Configuration Settings]]
+## Table of Contents
+
+### [[Initial Research]]
+### [[Configuration Settings]]
