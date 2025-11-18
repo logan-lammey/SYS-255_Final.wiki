@@ -1,3 +1,6 @@
-Welcome to the SYS-255_Final wiki!
+## SYS-255 Cloud Hosting Final Project
+
+**Logan Lammey & Colin Yeager**
+
 - [[Initial Research]]
 - [[Configuration Settings]]
