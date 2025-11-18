@@ -2,5 +2,5 @@
 
 ## Table of Contents
 
-### [[Initial Research]]
-### [[Configuration Settings]]
+- [[Initial Research]]
+- [[Configuration Settings]]
