@@ -1,6 +1,5 @@
 ## Active Directory
-**Network Configuration:**
-
-**Passwords:**
+### Network Configuration
+### Passwords
 
 ADMINISATOR: Context-Cable39
