@@ -1,7 +1,8 @@
 ## IP Addresses
-* LAN:10.0.0.5
-* WAN:10.0.17.111
-* AD:10.0.0.6
+
+* FIREWALL LAN: 10.0.0.5
+* FIREWALL WAN: 10.0.17.111
+* ADDS: 10.0.0.6
 
 ## Firewall
 ### Passwords
