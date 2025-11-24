@@ -1,3 +1,3 @@
-## Active Directory Server
+## Active Directory
 
 ADMINISATOR: Context-Cable39
