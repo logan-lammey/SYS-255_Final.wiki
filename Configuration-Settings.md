@@ -3,7 +3,7 @@
 * FIREWALL LAN: 10.0.0.5
 * FIREWALL WAN: 10.0.17.111
 * ADDS: 10.0.0.6
-
+* WKS: 10.0.0.100
 ## Firewall
 ### Passwords
 
