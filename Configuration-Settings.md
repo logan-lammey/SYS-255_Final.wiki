@@ -12,6 +12,6 @@ pfsense: Hear-Frequency22
 ## Active Directory
 ### Passwords
 
-ADMINISATOR: Context-Cable39
-DSRM: Dairy-Revolution88
-WKS: Pile-Range67
+* ADMINISATOR: Context-Cable39
+* DSRM: Dairy-Revolution88
+* wks-devoops: Pile-Range67
