@@ -14,6 +14,8 @@ pfsense: Hear-Frequency22
 
 * ADMINISATOR: Context-Cable39
 * DSRM: Dairy-Revolution88
+* yeager.lammey-adm: Oppose-Champion67
+* yeager.lammey: Nursery-Circulate54
 
 ## Workstation
 ### Passwords
