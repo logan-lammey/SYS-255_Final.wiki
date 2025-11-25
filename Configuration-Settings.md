@@ -14,4 +14,7 @@ pfsense: Hear-Frequency22
 
 * ADMINISATOR: Context-Cable39
 * DSRM: Dairy-Revolution88
+
+## Workstation
+### Passwords
 * wks-devoops: Pile-Range67
