@@ -3,4 +3,4 @@
 ## Table of Contents
 
 - [[Initial Research]]
-- [[Configuration Settings]]
+- [[Configuration]]
