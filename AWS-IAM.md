@@ -6,7 +6,7 @@ AWS console has it's own **Identity Access Management** system which will be uti
 
 To create a user, we simply need to navigate to the IAM section of the AWS web console, select "Users" and "Create User"
 
-<img width="1273" height="406" alt="image" src="https://github.com/user-attachments/assets/219cf1be-2270-4275-b63c-cfd2e9219e2a" />
+<img width="975" height="282" alt="image" src="https://github.com/user-attachments/assets/95ae4548-55a6-4536-87fd-0f016e0d9e55" />
 
 ## Creating Groups
 
