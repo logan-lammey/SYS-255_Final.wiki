@@ -18,7 +18,7 @@ By following the same process as creating users, we created an "Admin" group whi
 
 It can be a little tricky to sign in with an IAM user account. What you need to do is navigate to the user you want to sign in with on the root account, and take note of the account ID, which will be part of the ARN.
 
-<img width="378" height="258" alt="image" src="https://github.com/user-attachments/assets/979c283e-ad44-4563-8593-76420c3efeb9" /> 
+<img width="323" height="177" alt="image" src="https://github.com/user-attachments/assets/440a57f9-2b3a-4169-befc-230065787edd" />
 
 Once you've taken note of this, you can access the AWS console sign-in, and specify account ID, IAM username, and your password.
 
