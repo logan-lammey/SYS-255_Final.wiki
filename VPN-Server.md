@@ -12,4 +12,10 @@ We name the interface "EC2SiteToSite", choose VPN as the connection type, and ch
 
 For the destination address, we choose the public IP address of the firewall, and created the credentials to finish the setup.
 
-We will soon need to add a static route, but before we can do that, we should set up our EC2 instance.
+Lastly, we need to add a static route to our EC2 server. We will need a destination and subnet mask for this, which we can retrieve by using the "ipconfig" command on the secondary AD server.
+
+<img width="609" height="238" alt="image" src="https://github.com/user-attachments/assets/5c8d82bc-21ed-44e3-8407-ccf74994ea26" />
+
+<img width="401" height="329" alt="image" src="https://github.com/user-attachments/assets/98e54982-ffef-4cff-8b10-e666df1f6f70" />
+
+> Metric set to 1 because there is only one server
