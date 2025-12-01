@@ -29,3 +29,10 @@ AWS uses something called "Instance Types" or virtual server types, in order to 
 For our purposes, the free tier "t3.micro" will suffice, so after making our selection we select "Launch instance"
 
 <img width="530" height="518" alt="image" src="https://github.com/user-attachments/assets/699edf4c-814e-4a63-8498-f64c9ca160d1" />
+
+## Verification
+
+By navigating to "Instances" in the EC2 panel, we can see that our instance has been successfully created and is currently running.
+
+<img width="698" height="163" alt="image" src="https://github.com/user-attachments/assets/352cb235-ddc6-43d5-a636-c112f2a0c8c6" />
+
