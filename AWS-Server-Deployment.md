@@ -10,29 +10,16 @@ To start, we navigate to the search bar in the AWS web console, and search for "
 
 <img width="1013" height="204" alt="image" src="https://github.com/user-attachments/assets/ac59844e-0d71-43b7-94aa-cd883f9635e8" />
 
-Under the "Images->AMIs" section, there is an assortment of private and public images available. In the case of a virtual server, the AMI will boil down to which operating system we want to use. We chose to use Windows Server 2022, which is the same version our ADDS VM is currently running.
+On the dashboard, there is a section titled "Launch instance", this will provide a guided setup for creating a new instance.
 
-After selecting the AMI we want to use, we can then select the "Launch instance from AMI" button.
+<img width="537" height="229" alt="image" src="https://github.com/user-attachments/assets/5be52805-ed70-450f-8c29-6d60b1f4c4a4" />
 
-<img width="919" height="343" alt="image" src="https://github.com/user-attachments/assets/c1ab7c39-09ca-4dbc-9886-ecb540dbaeb9" />
+For our instance name, we choose "ad2-devoops" as this is what the hostname will be eventually. We then choose a Windows Server 2022 Base AMI, which will be the OS the new instance is installed with.
 
-## Key Pairs
+<img width="1053" height="297" alt="image" src="https://github.com/user-attachments/assets/6f890335-8e03-4999-87b3-6ff361d66bb4" />
 
-Key pairs are private/public key pairs that allow you to actually SSH into your instance, for our case, we created an RSA key in PuTTy's ".ppk" format.
+AMIs, or Amazon Machine Images are essentially templates that include the operating system, application server, and applications. AMIs are interesting in the fact that multiple instances can be launched from a single AMI, allowing for quick deployment of servers with the same configurations.
 
-<img width="616" height="607" alt="image" src="https://github.com/user-attachments/assets/0e522c7b-7a63-404e-bae0-90470186083c" />
+Aside from creating an RSA key pairing, we just make sure that RDP traffic is allowed and then launch our instance.
 
-## Virtual Server Type
-
-AWS uses something called "Instance Types" or virtual server types, in order to specify the resource allocation/combination categorized into families for different workloads. 
-
-For our purposes, the free tier "t3.micro" will suffice, so after making our selection we select "Launch instance"
-
-<img width="530" height="518" alt="image" src="https://github.com/user-attachments/assets/699edf4c-814e-4a63-8498-f64c9ca160d1" />
-
-## Verification
-
-By navigating to "Instances" in the EC2 panel, we can see that our instance has been successfully created and is currently running.
-
-<img width="698" height="163" alt="image" src="https://github.com/user-attachments/assets/352cb235-ddc6-43d5-a636-c112f2a0c8c6" />
-
+<img width="685" height="74" alt="image" src="https://github.com/user-attachments/assets/3f62a684-7006-4498-a867-6810c10f5b47" />
