@@ -1,6 +1,6 @@
 # Overview
 
-In order to ensure proper redundancy, we can't use a client VPN connection, we need a proper site-to-site/demand-dial VPN tunnel.
+In order to ensure proper redundancy, we can't use a client VPN connection, we need a proper site-to-site/demand-dial VPN tunnel. We will start by making the tunnel from the AD to the AWS server
 
 ## Creating the VPN Interface
 
