@@ -18,4 +18,4 @@ Once the role is successfully installed, we open the configuration helper, and e
 
 Now that the role is installed, we can configure it by right-clicking our AD server and selecting the configure button.
 
-<img width="1060" height="466" alt="image" src="https://github.com/user-attachments/assets/800bd997-2cd4-4214-95f2-d5ca876cd5ee" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/800bd997-2cd4-4214-95f2-d5ca876cd5ee" />
