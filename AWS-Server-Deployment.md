@@ -15,3 +15,17 @@ Under the "Images->AMIs" section, there is an assortment of private and public i
 After selecting the AMI we want to use, we can then select the "Launch instance from AMI" button.
 
 <img width="919" height="343" alt="image" src="https://github.com/user-attachments/assets/c1ab7c39-09ca-4dbc-9886-ecb540dbaeb9" />
+
+## Key Pairs
+
+Key pairs are private/public key pairs that allow you to actually SSH into your instance, for our case, we created an RSA key in PuTTy's ".ppk" format.
+
+<img width="616" height="607" alt="image" src="https://github.com/user-attachments/assets/0e522c7b-7a63-404e-bae0-90470186083c" />
+
+## Virtual Server Type
+
+AWS uses something called "Instance Types" or virtual server types, in order to specify the resource allocation/combination categorized into families for different workloads. 
+
+For our purposes, the free tier "t3.micro" will suffice, so after making our selection we select "Launch instance"
+
+<img width="530" height="518" alt="image" src="https://github.com/user-attachments/assets/699edf4c-814e-4a63-8498-f64c9ca160d1" />
