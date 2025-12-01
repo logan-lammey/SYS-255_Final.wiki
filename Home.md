@@ -7,3 +7,4 @@
 - [[AWS Identity & Access Management]]
 - [[AWS Server Deployment]]
 - [[RDP Setup]]
+- [[VPN Role]]
