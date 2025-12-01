@@ -8,4 +8,5 @@
 - [[AWS Server Deployment]]
 - [[RDP Setup]]
 - [[VPN Role]]
-- [[VPN Tunnel]]
+- [[AD Route]]
+- [[AWS Route]]
