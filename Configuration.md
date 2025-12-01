@@ -1,22 +1,18 @@
-## IP Addresses
+## Overview
 
-* **FIREWALL LAN**: 10.0.0.5
-* **FIREWALL WAN**: 10.0.17.111
-* **ADDS**: 10.0.0.6
-* **WKS**: 10.0.0.100
-## Firewall
-### Passwords
+| Hostname    | IP Address | Description                                                             |
+|-------------|------------|-------------------------------------------------------------------------|
+| fw-devoops  | 10.0.0.5   | PfSense firewall                                                        |
+| ad-devoops  | 10.0.0.6   | Windows Server 2022 configured as an Active Directory Domain Controller |
+| wks-devoops | DHCP       | Windows 11 Pro workstation                                              |
 
-**pfsense**: Hear-Frequency22
+## Credentials
 
-## Active Directory
-### Passwords
-
-* **ADMINISTRATOR**: Context-Cable39
-* **DSRM**: Dairy-Revolution88
-* **yeager.lammey-adm**: Oppose-Champion67
-* **yeager.lammey**: Nursery-Circulate54
-
-## Workstation
-### Passwords
-* **Bob**: Pile-Range67
+| Hostname    | User              | Password            |
+|-------------|-------------------|---------------------|
+| fw-devoops  | pfsense           | Hear-Frequency22    |
+| ad-devoops  | ADMINISTRATOR     | Context-Cable39     |
+| ad-devoops  | DSRM              | Dairy-Revolution88  |
+| ad-devoops  | yeager.lammey-adm | Oppose-Champion67   |
+| ad-devoops  | yeager.lammey     | Nursery-Circulate54 |
+| wks-devoops | Bob               | Pile-Range67        |
