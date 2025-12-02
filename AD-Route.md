@@ -10,7 +10,7 @@ To start, we open the Routing and Remote Access application, right-click on "Net
 
 We name the interface "EC2SiteToSite", choose VPN as the connection type, and choose IKEv2, as it is commonly used for site-to-site connections.
 
-For the destination address, we choose the public IP address of the firewall, and created the credentials to finish the setup.
+For the destination address, we choose the public IP address of the AWS server, and created the credentials to finish the setup.
 
 Lastly, we need to add a static route to our EC2 server. We will need a destination and subnet mask for this, which we can retrieve by using the "ipconfig" command on the secondary AD server.
 
