@@ -21,3 +21,21 @@ We then create a strong pre-shared key. This will need to be set on both the on-
 For encryption, we choose AES-256 hashed by SHA256, and leave everything else default.
 
 <img width="1417" height="295" alt="image" src="https://github.com/user-attachments/assets/95280814-5dd1-4c74-b6d0-643df2f38073" />
+
+## Phase 2
+
+For phase 2, we need to specify our LANs for both on-premise and the AWS server.
+
+<img width="1414" height="474" alt="image" src="https://github.com/user-attachments/assets/a5770a8d-f8e1-42bc-baf9-60cbd1b37dbe" />
+
+For the key exchange, we mirror the configuration from phase 1.
+
+<img width="1415" height="640" alt="image" src="https://github.com/user-attachments/assets/b5109058-e48c-4378-a53c-943eb644dbd8" />
+
+## FW Rules
+
+We now need to configure the actual firewall rules. So, after enabling IPsec, we navigate to the Firewall->Rules->IPsec screen and add a new rule.
+
+Since we trust the AWS server, we're just going to allow all traffic.
+
+<img width="1415" height="871" alt="image" src="https://github.com/user-attachments/assets/7005a8f0-e867-41a4-aba1-edf17a4bfcf7" />
