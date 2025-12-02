@@ -27,3 +27,21 @@ Now, we need to copy that public key, and create two "peer"s in the PfSense pane
 > The 10.100.0.2 IP will be the AWS WireGuard IP
 
 <img width="1713" height="213" alt="image" src="https://github.com/user-attachments/assets/42e7a253-2a19-4825-9ae8-e96898745002" />
+
+## Routing
+
+We now need to add routing both on PfSense and the AWS server. We will start with PfSense. Before routing can be done we need to create the interface to use. So we create WG and assign it the IP 10.100.0.1/24 as specified in the tunnel configuration.
+
+<img width="1478" height="257" alt="image" src="https://github.com/user-attachments/assets/d1c6e244-11c4-4391-ad59-9b121c043da8" />
+
+We then need to create the gateway, where we will specify the interface we just created, and leave the IP blank (point-to-point tunnel).
+
+<img width="1721" height="214" alt="image" src="https://github.com/user-attachments/assets/edf3c607-221b-4058-9ff0-fab3ba7b47a1" />
+
+We then create a static route with the AWS server's LAN.
+
+<img width="1718" height="164" alt="image" src="https://github.com/user-attachments/assets/2961c5f8-8832-40b5-802b-c597f79701ab" />
+
+On the AWS server we now need to do the same thing just without a firewall. 
+
+<img width="641" height="79" alt="image" src="https://github.com/user-attachments/assets/84977671-4ef0-49e7-ba1f-14bbdcf72ac6" />
