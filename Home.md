@@ -8,3 +8,4 @@
 - [[AWS Server Deployment]]
 - [[RDP Setup]]
 - [[WireGuard Setup]]
+- [[Firewall Rules]]
