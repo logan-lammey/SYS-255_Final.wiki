@@ -22,8 +22,8 @@ We now need to generate a public/private key for a tunnel on the client side, wh
 
 <img width="772" height="608" alt="image" src="https://github.com/user-attachments/assets/1663aa23-4548-4bee-ae15-f4fb9028a5c9" />
 
-Now, we need to copy that public key, and create a "peer" in the PfSense panel. A peer is essentially any device connected to a WireGuard VPN.
+Now, we need to copy that public key, and create two "peer"s in the PfSense panel. A peer is essentially any device connected to a WireGuard VPN, and since this is going to go two ways, we need two peers.
 
 > The 10.100.0.2 IP will be the AWS WireGuard IP
 
-<img width="1716" height="164" alt="image" src="https://github.com/user-attachments/assets/4a837d8e-e85e-4e55-acab-c425ae1a6cd6" />
+<img width="1713" height="213" alt="image" src="https://github.com/user-attachments/assets/42e7a253-2a19-4825-9ae8-e96898745002" />
