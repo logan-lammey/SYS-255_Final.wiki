@@ -2,7 +2,7 @@
 
 Because we have a PfSense firewall in our on-premise network, we need to configure the firewall to know how to handle the VPN connection coming from the AWS server. To do this we will set up site-to-site IPsec
 
-## PfSense Config
+## Phase 1
 
 To start, we log into the PfSense web panel as admin, navigate to the IPsec section, and create phase 1.
 
@@ -17,3 +17,13 @@ For the proposal, we choose mutual PSK, and generate a pre-shared key that will 
 Back on the AWS server, we once again open the properties of the interface, this time specifying the preshared key that we just generated.
 
 <img width="383" height="464" alt="image" src="https://github.com/user-attachments/assets/35fda11a-f34b-43e3-a4c3-23d169679b73" />
+
+## Phase 2
+
+Now, for the phase 2 configuration, we first enter the private subnet of the AWS server.
+
+<img width="1423" height="479" alt="image" src="https://github.com/user-attachments/assets/208ea23b-0cd6-4ef8-ab22-3f50aa6176ab" />
+
+Everything else we leave default/matching RRAS. The final tunnel setup for the on-premise firewall will look like this.
+
+<img width="1424" height="451" alt="image" src="https://github.com/user-attachments/assets/83af8ace-6479-4c7e-8ef2-f8b4d8a83d90" />
