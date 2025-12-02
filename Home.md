@@ -8,6 +8,3 @@
 - [[AWS Server Deployment]]
 - [[RDP Setup]]
 - [[VPN Role]]
-- [[AD Route]]
-- [[AWS Route]]
-- [[FW Rules]]
