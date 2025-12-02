@@ -7,6 +7,4 @@
 - [[AWS Identity & Access Management]]
 - [[AWS Server Deployment]]
 - [[RDP Setup]]
-- [[VPN Role]]
-- [[FW Setup]]
-- [[AWS Tunnel]]
+- [[WireGuard Setup]]
