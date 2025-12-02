@@ -26,4 +26,10 @@ Now, for the phase 2 configuration, we first enter the private subnet of the AWS
 
 Everything else we leave default/matching RRAS. The final tunnel setup for the on-premise firewall will look like this.
 
-<img width="1424" height="451" alt="image" src="https://github.com/user-attachments/assets/83af8ace-6479-4c7e-8ef2-f8b4d8a83d90" />
+<img width="1410" height="444" alt="image" src="https://github.com/user-attachments/assets/cfe6731c-efef-4ef8-b7c2-b01154f5b620" />
+
+## AWS
+
+Now, we still need to add the firewall rules for the AWS server, so by opening the instance, and the security rules we add the following inbound rules.
+
+<img width="1644" height="251" alt="image" src="https://github.com/user-attachments/assets/2cb0d443-4840-4d29-b7f6-edd1f8f20c49" />
