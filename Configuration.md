@@ -15,6 +15,6 @@
 | ad-devoops  | DSRM              | Dairy-Revolution88    |
 | ad-devoops  | yeager.lammey-adm | Oppose-Champion67     |
 | ad-devoops  | yeager.lammey     | Nursery-Circulate54   |
-| ad-devoops  | AD2               | Realize-Collection32! |
-| ad2-devoops | EC2               | Distance-Arrange09!   |
+| ad-devoops  | AD2               | Realize-Collection32  |
+| ad2-devoops | EC2               | Distance-Arrange09    |
 | wks-devoops | Bob               | Pile-Range67          |
