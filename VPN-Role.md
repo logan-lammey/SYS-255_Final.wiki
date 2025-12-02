@@ -23,5 +23,3 @@ Now that the role is installed, we can configure it by right-clicking our AD ser
 We're going to select "Custom Configuration" and then select "VPN Access" and "LAN Routing". VPN access is obviously needed to connect the server to the network, and LAN routing will allow traffic from other endpoints aside from the two ADs to interact.
 
 <img width="498" height="300" alt="image" src="https://github.com/user-attachments/assets/f809711e-1e7f-4ed3-a932-26074c99e5d8" />
-
-Now that it is installed, we can continue on to creating the 
