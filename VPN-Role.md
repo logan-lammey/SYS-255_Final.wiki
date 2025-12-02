@@ -20,6 +20,6 @@ Now that the role is installed, we can configure it by right-clicking our AD ser
 
 <img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/800bd997-2cd4-4214-95f2-d5ca876cd5ee" />
 
-We're going to select "Custom Configuration" and then select "VPN Access" and "LAN Routing". VPN access is obviously needed to connect the server to the network, and LAN routing will allow traffic from other endpoints aside from the two ADs to interact.
+We're going to select "Custom Configuration" and then select "Demand-Dial" and "LAN Routing". We are going to be creating a site-to-site tunnel, so these two services will be essential
 
-<img width="498" height="300" alt="image" src="https://github.com/user-attachments/assets/f809711e-1e7f-4ed3-a932-26074c99e5d8" />
+<img width="512" height="434" alt="image" src="https://github.com/user-attachments/assets/337d58e5-19c7-4197-9cff-923ba7030354" />
