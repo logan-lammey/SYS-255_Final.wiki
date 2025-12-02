@@ -19,3 +19,7 @@ Lastly, we need to add a static route to our EC2 server. We will need a destinat
 <img width="401" height="329" alt="image" src="https://github.com/user-attachments/assets/98e54982-ffef-4cff-8b10-e666df1f6f70" />
 
 > Metric set to 1 because we don't want do compete with other routes
+
+Finally, we open the properties of the interface, and ensure that the connection is persistent.
+
+<img width="496" height="150" alt="image" src="https://github.com/user-attachments/assets/6cd7d0ad-d2c9-4512-a28d-476c39834d3f" />
