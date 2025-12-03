@@ -44,3 +44,5 @@ To be clear, it essentially boiled down to letting in Wireguard traffic on both 
 Once everything is routed and the tunnel is established, we can configure the network adapter to give the AWS server an IP, assign the proper default gateway and DNS server, and it will be integrated into the network.
 
 <img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/5a1406ed-80db-432f-9b5a-4cfd7a825d43" />
+
+> We later added the line "DNS = 10.0.0.6" to the Wireguard config to auto set the DNS server
