@@ -15,3 +15,4 @@
 
 - [[Creating AWS Snapshots]]
 - [[Using AWS Session Manager]]
+- [[AWS Elastic IPs]]
