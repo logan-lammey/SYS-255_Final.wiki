@@ -41,3 +41,9 @@ How it works is that whenever traffic from the tunnel (10.99.0.0/24) is destined
 In practice, this was a very short fix, we just needed to add the mapping in PfSense, however the realization that it was an issue with packets finding their way back to the AWS server after having so much trouble with getting into the server took a bit of time for us to come to.
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/06a46b5e-fc41-4816-b5e8-6184e8a49996" />
+
+## Connection Tests
+
+Once everything is routed and the tunnel is established, we can configure the network adapter to give the AWS server an IP, assign the proper default gateway and DNS server, and it will be integrated into the network.
+
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/5a1406ed-80db-432f-9b5a-4cfd7a825d43" />
