@@ -27,6 +27,14 @@ To be clear, it essentially boiled down to letting in Wireguard traffic on both 
 
 ## AWS
 
+### Security Group
+
+| Protocol | Source | Port  | Destination | Port |
+|----------|--------|-------|-------------|------|
+| IPv4 *   | *      | 51820 | *           | *    |
+
+### Windows Firewall
+
 | Protocol | Source | Port  | Destination | Port |
 |----------|--------|-------|-------------|------|
 | IPv4 *   | *      | 51820 | *           | *    |
