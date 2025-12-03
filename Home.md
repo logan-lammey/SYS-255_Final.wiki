@@ -9,3 +9,4 @@
 5. [[RDP Setup]]
 6. [[Wireguard Setup]]
 7. [[Firewall Setup]]
+8. [[Domain Joining]]
