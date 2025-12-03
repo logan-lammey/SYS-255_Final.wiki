@@ -1,10 +1,11 @@
 ## Overview
 
-| Hostname    | IP Address | Description                                                             |
-|-------------|------------|-------------------------------------------------------------------------|
-| fw-devoops  | 10.0.0.5   | PfSense firewall                                                        |
-| ad-devoops  | 10.0.0.6   | Windows Server 2022 configured as an Active Directory Domain Controller |
-| wks-devoops | DHCP       | Windows 11 Pro workstation                                              |
+| Hostname    | IP Address  | Description                                                              |
+|-------------|-------------|--------------------------------------------------------------------------|
+| fw-devoops  | 10.0.0.5    | PfSense firewall                                                        |
+| ad-devoops  | 10.0.0.6    | Windows Server 2022 configured as an Active Directory Domain Controller |
+| wks-devoops | DHCP        | Windows 11 Pro workstation                                              |
+| ad2-devoops | 172.31.32.1 | AWS Hosted Windows Server 2022 configured as an ADDC and DHCP server    |
 
 ## Credentials
 
