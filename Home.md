@@ -2,16 +2,14 @@
 
 ## Table of Contents
 
-1. [[Initial Research]]
-2. [[Configuration]]
-3. [[AWS Identity & Access Management]]
-4. [[AWS Server Deployment]]
-5. [[RDP Setup]]
-6. [[Wireguard Setup]]
-7. [[Firewall Setup]]
-8. [[Domain Joining]]
-9. [[Promotion & Redundancy]]
-10. [[DHCP Setup]]
+1. [[Configuration]]
+2. [[AWS Identity & Access Management]]
+3. [[AWS Server Deployment]]
+4. [[RDP Setup]]
+5. [[Wireguard Setup]]
+6. [[Firewall Setup]]
+7. [[Domain Joining]]
+8. [[Promotion & Redundancy]]
 
 ## Additional Notes
 
