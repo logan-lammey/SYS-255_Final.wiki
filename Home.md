@@ -11,6 +11,7 @@
 7. [[Firewall Setup]]
 8. [[Domain Joining]]
 9. [[Promotion & Redundancy]]
+10. [[DHCP Setup]]
 
 ## Additional Notes
 
