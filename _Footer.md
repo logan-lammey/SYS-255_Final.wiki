@@ -1,5 +1,4 @@
 ## Additional Notes
 
-[[Creating AWS Snapshots]]
-
-[[Using AWS Session Manager]]
+- [[Creating AWS Snapshots]]
+- [[Using AWS Session Manager]]
