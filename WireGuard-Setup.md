@@ -14,7 +14,7 @@ Below you'll find our network setup for Wireguard.
 
 | Location     | WireGuard IP | LAN Subnet  | Endpoint    |
 |--------------|--------------|-------------|-------------|
-| AWS Instance | 10.99.0.1/24 | Varies      | 52.14.90.30 |
+| AWS Instance | 10.99.0.1/24 | Varies      | 3.12.68.95  |
 | On-Prem FW   | 10.99.0.2/24 | 10.0.0.0/24 | NAT         |
 
 To achieve this, we installed Wireguard on our AWS server, and configured a tunnel to listen on port 51820 (default for Wireguard), and route the 10.0.0.0/24 LAN as well as the WireGuard IP address for the on-prem firewall.
