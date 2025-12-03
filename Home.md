@@ -10,3 +10,8 @@
 6. [[Wireguard Setup]]
 7. [[Firewall Setup]]
 8. [[Domain Joining]]
+
+## Additional Notes
+
+- [[Creating AWS Snapshots]]
+- [[Using AWS Session Manager]]
