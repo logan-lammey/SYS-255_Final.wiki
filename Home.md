@@ -7,3 +7,4 @@
 3. [[AWS Identity & Access Management]]
 4. [[AWS Server Deployment]]
 5. [[RDP Setup]]
+6. [[Wireguard Setup]]
