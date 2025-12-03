@@ -14,6 +14,7 @@
 | fw-devoops  | admin (pfsense)   | Hear-Frequency22    |
 | ad-devoops  | ADMINISTRATOR     | Context-Cable39     |
 | ad-devoops  | DSRM              | Dairy-Revolution88  |
+| ad2-devoops | DSRM              | Fairly-Jealous43    |
 | ad-devoops  | yeager.lammey-adm | Oppose-Champion67   |
 | ad-devoops  | yeager.lammey     | Nursery-Circulate54 |
 | wks-devoops | Bob               | Pile-Range67        |
