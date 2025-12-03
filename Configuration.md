@@ -9,13 +9,13 @@
 
 ## Credentials
 
-| Hostname    | User              | Password              |
-|-------------|-------------------|-----------------------|
-| fw-devoops  | pfsense           | Hear-Frequency22      |
-| ad-devoops  | ADMINISTRATOR     | Context-Cable39       |
-| ad-devoops  | DSRM              | Dairy-Revolution88    |
-| ad-devoops  | yeager.lammey-adm | Oppose-Champion67     |
-| ad-devoops  | yeager.lammey     | Nursery-Circulate54   |
-| ad2-devoops | AD2               | Realize-Collection32  |
-| ad-devoops  | EC2               | Distance-Arrange09    |
-| wks-devoops | Bob               | Pile-Range67          |
+| Hostname    | User              | Password            |
+|-------------|-------------------|---------------------|
+| fw-devoops  | pfsense           | Hear-Frequency22    |
+| ad-devoops  | ADMINISTRATOR     | Context-Cable39     |
+| ad-devoops  | DSRM              | Dairy-Revolution88  |
+| ad-devoops  | yeager.lammey-adm | Oppose-Champion67   |
+| ad-devoops  | yeager.lammey     | Nursery-Circulate54 |
+| wks-devoops | Bob               | Pile-Range67        |
+
+> `ad2-devoops` is accessed via RSA key
