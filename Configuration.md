@@ -1,3 +1,7 @@
+# Network Map
+
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/43536af1-fcd0-4d72-bc42-a86a9b7c2646" />
+
 ## Overview
 
 | Hostname    | IP Address  | Description                                                             |
