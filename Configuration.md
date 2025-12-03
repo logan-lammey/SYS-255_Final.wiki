@@ -11,7 +11,7 @@
 
 | Hostname    | User              | Password            |
 |-------------|-------------------|---------------------|
-| fw-devoops  | pfsense           | Hear-Frequency22    |
+| fw-devoops  | admin (pfsense)   | Hear-Frequency22    |
 | ad-devoops  | ADMINISTRATOR     | Context-Cable39     |
 | ad-devoops  | DSRM              | Dairy-Revolution88  |
 | ad-devoops  | yeager.lammey-adm | Oppose-Champion67   |
