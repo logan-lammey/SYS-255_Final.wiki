@@ -4,6 +4,13 @@ In order for the AWS server and the on-premise LAN to interact with eachother, t
 
 To be clear, it essentially boiled down to letting in Wireguard traffic on both sides.
 
+## Side Note
+
+One of our larger troubleshooting issues was actually do to an accidental click when creating our firewall rules. When specifying the destination for our WG firewall rule, there is a button labeled "Invert match". What this does, is that instead of allowing only that specified IP address, it allows everything **besides** the IP address. We didn't realize we enabled this until triple-checking the firewall rules and noticing a little "!" character next to our rules.
+
+<img width="700" height="150" alt="image" src="https://github.com/user-attachments/assets/080d1238-a583-4377-a091-2e5ac1c530bf" />
+
+
 ## PfSense
 
 ### LAN
