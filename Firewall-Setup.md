@@ -38,3 +38,9 @@ To be clear, it essentially boiled down to letting in Wireguard traffic on both 
 | Protocol | Source | Port  | Destination | Port |
 |----------|--------|-------|-------------|------|
 | IPv4 *   | *      | 51820 | *           | *    |
+
+## Connection Tests
+
+Once everything is routed and the tunnel is established, we can configure the network adapter to give the AWS server an IP, assign the proper default gateway and DNS server, and it will be integrated into the network.
+
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/5a1406ed-80db-432f-9b5a-4cfd7a825d43" />
