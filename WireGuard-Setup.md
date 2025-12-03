@@ -40,6 +40,6 @@ How it works is that whenever traffic from the tunnel (10.99.0.0/24) is destined
 4. Device replies to 10.0.0.5
 5. Firewall de-NATs and sends the reply back through the tunnel
 
-In practice, this was a very short fix, we just needed to add the mapping in PfSense, however the realization that it was an issue with packets finding their way back to the AWS server after having so much trouble with getting into the server took a bit of time for us to come to.
+In practice, this was a very short fix, we just needed to add the mapping in PfSense, however the realization that it was an issue with packets finding their way back to the AWS server after having so much trouble with the opposite direction took us a little.
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/06a46b5e-fc41-4816-b5e8-6184e8a49996" />
