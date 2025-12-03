@@ -10,6 +10,7 @@
 6. [[Wireguard Setup]]
 7. [[Firewall Setup]]
 8. [[Domain Joining]]
+9. [[Promotion & Redundancy]]
 
 ## Additional Notes
 
