@@ -1,6 +1,7 @@
 # SYS-255 Cloud Hosting Final Project
 
-[[Submission Materials]]
+- [[Submission Materials]]
+- [[References]]
 
 ## Table of Contents
 
