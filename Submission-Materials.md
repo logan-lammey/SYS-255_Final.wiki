@@ -2,6 +2,12 @@
 
 https://youtu.be/SXFW-TOUWUQ
 
+# Test Script
+
+- Show DNS functionality with the Wireguard IP used as DNS server
+- Show established tunnel on PfSense side as well as AD server pool showing the AD2 has been added
+- Show established tunnel on AWS side, as well as proof of DNS record replication
+
 # Discussion
 
 ## Colin
