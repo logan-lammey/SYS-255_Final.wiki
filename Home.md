@@ -2,7 +2,7 @@
 
 Devoops successfully integrated a cloud VPS into our NATed LAN, and created redundancy for our existing infrastructure, by creating a secondary ADDS server, networking and routing everything together manually through Wireguard.
 
-# Overview
+## Overview
 
 - Locally deployed a PfSense firewall, ADDS server, and a Windows workstation
 - Created EC2 instance imaged with Windows Server 2022
