@@ -1,7 +1,5 @@
 # SYS-255 Cloud Hosting Final Project
 
-# Project Description
-
 Devoops successfully integrated a cloud VPS into our NATed LAN, and created redundancy for our existing infrastructure, by creating a secondary ADDS server, networking and routing everything together manually through Wireguard.
 
 # Overview
